@@ -1,1 +1,2 @@
-# Advance Programming Language ( APL )
+# Advance Programming Language (APL)
+Lecturer : Koun Saktika
