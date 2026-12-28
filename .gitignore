@@ -1,15 +1,21 @@
-# Python virtual environments
+# Virtual environments
 .venv/
-.venv-*/
-venv/
 env/
+venv/
 
 # Python cache
 __pycache__/
 *.py[cod]
+
+# Executable files
+*.exe
 
 # Jupyter
 .ipynb_checkpoints/
 
 # VS Code
 .vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
